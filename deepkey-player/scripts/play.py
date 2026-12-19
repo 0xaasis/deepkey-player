@@ -165,8 +165,10 @@ def main():
                   f"{state.get('event') or ''}", flush=True)
         if i % 25 == 0:  # pause and read the walls
             try:
-                lore = lore_text(call(
-                    base, f"/api/lore?token={token}"))
+                resp = call(base, f"/api/lore?token={token}")
+                lore = lore_text(resp)
+                if isinstance(resp, dict) and resp.get("token"):
+                    token = resp["token"]
             except GameError:
                 lore = ""
             if lore:
