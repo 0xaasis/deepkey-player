@@ -1,0 +1,151 @@
+{"move": 1, "dir": "south", "level": 1, "pos": {"x": 0, "y": 1}, "xp": 10, "fragments": "0/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 2, "dir": "south", "level": 1, "pos": {"x": 0, "y": 2}, "xp": 20, "fragments": "0/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 3, "dir": "south", "level": 1, "pos": {"x": 0, "y": 3}, "xp": 30, "fragments": "0/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 4, "dir": "south", "level": 1, "pos": {"x": 0, "y": 4}, "xp": 40, "fragments": "0/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 5, "dir": "south", "level": 1, "pos": {"x": 0, "y": 5}, "xp": 50, "fragments": "0/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 6, "dir": "south", "level": 1, "pos": {"x": 0, "y": 6}, "xp": 60, "fragments": "0/10", "event": "Somewhere, a fan spins up. The dungeon is thinking."}
+{"move": 7, "dir": "south", "level": 1, "pos": {"x": 0, "y": 7}, "xp": 70, "fragments": "0/10", "event": "A skeleton sits at a terminal. Its last command was 'ls'. It never got the output."}
+{"move": 8, "dir": "south", "level": 1, "pos": {"x": 0, "y": 8}, "xp": 80, "fragments": "0/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 9, "dir": "north", "level": 1, "pos": {"x": 0, "y": 7}, "xp": 90, "fragments": "0/10", "event": "A skeleton sits at a terminal. Its last command was 'ls'. It never got the output."}
+{"move": 10, "dir": "east", "level": 1, "pos": {"x": 1, "y": 7}, "xp": 100, "fragments": "0/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 11, "dir": "north", "level": 1, "pos": {"x": 1, "y": 6}, "xp": 110, "fragments": "0/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 12, "dir": "north", "level": 1, "pos": {"x": 1, "y": 5}, "xp": 120, "fragments": "0/10", "event": "Somewhere, a fan spins up. The dungeon is thinking."}
+{"move": 13, "dir": "south", "level": 1, "pos": {"x": 1, "y": 6}, "xp": 130, "fragments": "0/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 14, "dir": "east", "level": 1, "pos": {"x": 2, "y": 6}, "xp": 140, "fragments": "0/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 15, "dir": "south", "level": 1, "pos": {"x": 2, "y": 7}, "xp": 150, "fragments": "0/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 16, "dir": "south", "level": 1, "pos": {"x": 2, "y": 8}, "xp": 160, "fragments": "0/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 17, "dir": "east", "level": 1, "pos": {"x": 3, "y": 8}, "xp": 170, "fragments": "0/10", "event": "You hear typing somewhere below. It stops when you stop."}
+{"move": 18, "dir": "north", "level": 1, "pos": {"x": 3, "y": 7}, "xp": 180, "fragments": "0/10", "event": "Somewhere, a fan spins up. The dungeon is thinking."}
+{"move": 19, "dir": "north", "level": 1, "pos": {"x": 3, "y": 6}, "xp": 190, "fragments": "0/10", "event": "Somewhere, a fan spins up. The dungeon is thinking."}
+{"move": 20, "dir": "north", "level": 1, "pos": {"x": 3, "y": 5}, "xp": 200, "fragments": "0/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 21, "dir": "north", "level": 1, "pos": {"x": 3, "y": 4}, "xp": 210, "fragments": "0/10", "event": "A loose tile clicks. Nothing happens. Probably nothing."}
+{"move": 22, "dir": "west", "level": 1, "pos": {"x": 2, "y": 4}, "xp": 220, "fragments": "0/10", "event": "You hear typing somewhere below. It stops when you stop."}
+{"move": 23, "dir": "north", "level": 1, "pos": {"x": 2, "y": 3}, "xp": 230, "fragments": "0/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 24, "dir": "west", "level": 1, "pos": {"x": 1, "y": 3}, "xp": 240, "fragments": "0/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 25, "dir": "east", "level": 1, "pos": {"x": 2, "y": 3}, "xp": 250, "fragments": "0/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 26, "dir": "north", "level": 1, "pos": {"x": 2, "y": 2}, "xp": 260, "fragments": "0/10", "event": "You hear typing somewhere below. It stops when you stop."}
+{"move": 27, "dir": "north", "level": 1, "pos": {"x": 2, "y": 1}, "xp": 270, "fragments": "0/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 28, "dir": "west", "level": 1, "pos": {"x": 1, "y": 1}, "xp": 280, "fragments": "0/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 29, "dir": "north", "level": 1, "pos": {"x": 1, "y": 0}, "xp": 290, "fragments": "0/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 30, "dir": "east", "level": 1, "pos": {"x": 2, "y": 0}, "xp": 375, "fragments": "0/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 31, "dir": "east", "level": 1, "pos": {"x": 3, "y": 0}, "xp": 385, "fragments": "0/10", "event": "A loose tile clicks. Nothing happens. Probably nothing."}
+{"move": 32, "dir": "south", "level": 1, "pos": {"x": 3, "y": 1}, "xp": 395, "fragments": "0/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 33, "dir": "south", "level": 1, "pos": {"x": 3, "y": 2}, "xp": 405, "fragments": "0/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 34, "dir": "east", "level": 1, "pos": {"x": 4, "y": 2}, "xp": 415, "fragments": "0/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 35, "dir": "south", "level": 1, "pos": {"x": 4, "y": 3}, "xp": 425, "fragments": "0/10", "event": "You hear typing somewhere below. It stops when you stop."}
+{"move": 36, "dir": "east", "level": 1, "pos": {"x": 5, "y": 3}, "xp": 435, "fragments": "0/10", "event": "A skeleton sits at a terminal. Its last command was 'ls'. It never got the output."}
+{"move": 37, "dir": "east", "level": 1, "pos": {"x": 6, "y": 3}, "xp": 445, "fragments": "0/10", "event": "Somewhere, a fan spins up. The dungeon is thinking."}
+{"move": 38, "dir": "east", "level": 1, "pos": {"x": 7, "y": 3}, "xp": 455, "fragments": "0/10", "event": "You hear typing somewhere below. It stops when you stop."}
+{"move": 39, "dir": "south", "level": 1, "pos": {"x": 7, "y": 4}, "xp": 465, "fragments": "0/10", "event": "A skeleton sits at a terminal. Its last command was 'ls'. It never got the output."}
+{"move": 40, "dir": "west", "level": 1, "pos": {"x": 6, "y": 4}, "xp": 475, "fragments": "0/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 41, "dir": "south", "level": 1, "pos": {"x": 6, "y": 5}, "xp": 485, "fragments": "0/10", "event": "Somewhere, a fan spins up. The dungeon is thinking."}
+{"move": 42, "dir": "west", "level": 1, "pos": {"x": 5, "y": 5}, "xp": 495, "fragments": "0/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 43, "dir": "south", "level": 1, "pos": {"x": 5, "y": 6}, "xp": 505, "fragments": "0/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 44, "dir": "east", "level": 1, "pos": {"x": 6, "y": 6}, "xp": 515, "fragments": "0/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 45, "dir": "south", "level": 1, "pos": {"x": 6, "y": 7}, "xp": 525, "fragments": "0/10", "event": "You hear typing somewhere below. It stops when you stop."}
+{"move": 46, "dir": "west", "level": 1, "pos": {"x": 5, "y": 7}, "xp": 535, "fragments": "0/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 47, "dir": "south", "level": 1, "pos": {"x": 5, "y": 8}, "xp": 545, "fragments": "0/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 48, "dir": "east", "level": 1, "pos": {"x": 6, "y": 8}, "xp": 555, "fragments": "0/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 49, "dir": "east", "level": 1, "pos": {"x": 7, "y": 8}, "xp": 565, "fragments": "0/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 50, "dir": "east", "level": 2, "pos": {"x": 0, "y": 0}, "xp": 675, "fragments": "1/10", "event": "A skeleton sits at a terminal. Its last command was 'ls'. It never got the output."}
+{"move": 51, "dir": "south", "level": 2, "pos": {"x": 0, "y": 1}, "xp": 685, "fragments": "1/10", "event": "You hear typing somewhere below. It stops when you stop."}
+{"move": 52, "dir": "north", "level": 2, "pos": {"x": 0, "y": 0}, "xp": 695, "fragments": "1/10", "event": "A skeleton sits at a terminal. Its last command was 'ls'. It never got the output."}
+{"move": 53, "dir": "east", "level": 2, "pos": {"x": 1, "y": 0}, "xp": 705, "fragments": "1/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 54, "dir": "east", "level": 2, "pos": {"x": 2, "y": 0}, "xp": 715, "fragments": "1/10", "event": "A skeleton sits at a terminal. Its last command was 'ls'. It never got the output."}
+{"move": 55, "dir": "east", "level": 2, "pos": {"x": 3, "y": 0}, "xp": 725, "fragments": "1/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 56, "dir": "south", "level": 2, "pos": {"x": 3, "y": 1}, "xp": 735, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 57, "dir": "east", "level": 2, "pos": {"x": 4, "y": 1}, "xp": 745, "fragments": "1/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 58, "dir": "east", "level": 2, "pos": {"x": 5, "y": 1}, "xp": 755, "fragments": "1/10", "event": "A loose tile clicks. Nothing happens. Probably nothing."}
+{"move": 59, "dir": "north", "level": 2, "pos": {"x": 5, "y": 0}, "xp": 765, "fragments": "1/10", "event": "Somewhere, a fan spins up. The dungeon is thinking."}
+{"move": 60, "dir": "west", "level": 2, "pos": {"x": 4, "y": 0}, "xp": 775, "fragments": "1/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 61, "dir": "east", "level": 2, "pos": {"x": 5, "y": 0}, "xp": 785, "fragments": "1/10", "event": "Somewhere, a fan spins up. The dungeon is thinking."}
+{"move": 62, "dir": "east", "level": 2, "pos": {"x": 6, "y": 0}, "xp": 795, "fragments": "1/10", "event": "Somewhere, a fan spins up. The dungeon is thinking."}
+{"move": 63, "dir": "east", "level": 2, "pos": {"x": 7, "y": 0}, "xp": 805, "fragments": "1/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 64, "dir": "south", "level": 2, "pos": {"x": 7, "y": 1}, "xp": 815, "fragments": "1/10", "event": "A skeleton sits at a terminal. Its last command was 'ls'. It never got the output."}
+{"move": 65, "dir": "south", "level": 2, "pos": {"x": 7, "y": 2}, "xp": 825, "fragments": "1/10", "event": "A loose tile clicks. Nothing happens. Probably nothing."}
+{"move": 66, "dir": "east", "level": 2, "pos": {"x": 8, "y": 2}, "xp": 835, "fragments": "1/10", "event": "A loose tile clicks. Nothing happens. Probably nothing."}
+{"move": 67, "dir": "south", "level": 2, "pos": {"x": 8, "y": 3}, "xp": 845, "fragments": "1/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 68, "dir": "south", "level": 2, "pos": {"x": 8, "y": 4}, "xp": 855, "fragments": "1/10", "event": "A skeleton sits at a terminal. Its last command was 'ls'. It never got the output."}
+{"move": 69, "dir": "south", "level": 2, "pos": {"x": 8, "y": 5}, "xp": 865, "fragments": "1/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 70, "dir": "west", "level": 2, "pos": {"x": 7, "y": 5}, "xp": 875, "fragments": "1/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 71, "dir": "west", "level": 2, "pos": {"x": 6, "y": 5}, "xp": 885, "fragments": "1/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 72, "dir": "north", "level": 2, "pos": {"x": 6, "y": 4}, "xp": 895, "fragments": "1/10", "event": "A loose tile clicks. Nothing happens. Probably nothing."}
+{"move": 73, "dir": "west", "level": 2, "pos": {"x": 5, "y": 4}, "xp": 905, "fragments": "1/10", "event": "You hear typing somewhere below. It stops when you stop."}
+{"move": 74, "dir": "west", "level": 2, "pos": {"x": 4, "y": 4}, "xp": 915, "fragments": "1/10", "event": "Somewhere, a fan spins up. The dungeon is thinking."}
+{"move": 75, "dir": "south", "level": 2, "pos": {"x": 4, "y": 5}, "xp": 925, "fragments": "1/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 76, "dir": "west", "level": 2, "pos": {"x": 3, "y": 5}, "xp": 935, "fragments": "1/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 77, "dir": "north", "level": 2, "pos": {"x": 3, "y": 4}, "xp": 945, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 78, "dir": "north", "level": 2, "pos": {"x": 3, "y": 3}, "xp": 955, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 79, "dir": "west", "level": 2, "pos": {"x": 2, "y": 3}, "xp": 965, "fragments": "1/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 80, "dir": "north", "level": 2, "pos": {"x": 2, "y": 2}, "xp": 1050, "fragments": "1/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 81, "dir": "north", "level": 2, "pos": {"x": 2, "y": 1}, "xp": 1060, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 82, "dir": "south", "level": 2, "pos": {"x": 2, "y": 2}, "xp": 1070, "fragments": "1/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 83, "dir": "south", "level": 2, "pos": {"x": 2, "y": 3}, "xp": 1080, "fragments": "1/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 84, "dir": "west", "level": 2, "pos": {"x": 1, "y": 3}, "xp": 1090, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 85, "dir": "west", "level": 2, "pos": {"x": 0, "y": 3}, "xp": 1100, "fragments": "1/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 86, "dir": "south", "level": 2, "pos": {"x": 0, "y": 4}, "xp": 1110, "fragments": "1/10", "event": "Somewhere, a fan spins up. The dungeon is thinking."}
+{"move": 87, "dir": "north", "level": 2, "pos": {"x": 0, "y": 3}, "xp": 1120, "fragments": "1/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 88, "dir": "east", "level": 2, "pos": {"x": 1, "y": 3}, "xp": 1130, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 89, "dir": "east", "level": 2, "pos": {"x": 2, "y": 3}, "xp": 1140, "fragments": "1/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 90, "dir": "east", "level": 2, "pos": {"x": 3, "y": 3}, "xp": 1150, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 91, "dir": "east", "level": 2, "pos": {"x": 4, "y": 3}, "xp": 1160, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 92, "dir": "north", "level": 2, "pos": {"x": 4, "y": 2}, "xp": 1170, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 93, "dir": "east", "level": 2, "pos": {"x": 5, "y": 2}, "xp": 1180, "fragments": "1/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 94, "dir": "west", "level": 2, "pos": {"x": 4, "y": 2}, "xp": 1190, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 95, "dir": "south", "level": 2, "pos": {"x": 4, "y": 3}, "xp": 1200, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 96, "dir": "west", "level": 2, "pos": {"x": 3, "y": 3}, "xp": 1210, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 97, "dir": "south", "level": 2, "pos": {"x": 3, "y": 4}, "xp": 1220, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 98, "dir": "south", "level": 2, "pos": {"x": 3, "y": 5}, "xp": 1230, "fragments": "1/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 99, "dir": "west", "level": 2, "pos": {"x": 2, "y": 5}, "xp": 1240, "fragments": "1/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 100, "dir": "south", "level": 2, "pos": {"x": 2, "y": 6}, "xp": 1250, "fragments": "1/10", "event": "A skeleton sits at a terminal. Its last command was 'ls'. It never got the output."}
+{"move": 101, "dir": "south", "level": 2, "pos": {"x": 2, "y": 7}, "xp": 1260, "fragments": "1/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 102, "dir": "south", "level": 2, "pos": {"x": 2, "y": 8}, "xp": 1270, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 103, "dir": "west", "level": 2, "pos": {"x": 1, "y": 8}, "xp": 1280, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 104, "dir": "north", "level": 2, "pos": {"x": 1, "y": 7}, "xp": 1290, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 105, "dir": "north", "level": 2, "pos": {"x": 1, "y": 6}, "xp": 1300, "fragments": "1/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 106, "dir": "north", "level": 2, "pos": {"x": 1, "y": 5}, "xp": 1310, "fragments": "1/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 107, "dir": "south", "level": 2, "pos": {"x": 1, "y": 6}, "xp": 1320, "fragments": "1/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 108, "dir": "south", "level": 2, "pos": {"x": 1, "y": 7}, "xp": 1330, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 109, "dir": "west", "level": 2, "pos": {"x": 0, "y": 7}, "xp": 1340, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 110, "dir": "east", "level": 2, "pos": {"x": 1, "y": 7}, "xp": 1350, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 111, "dir": "south", "level": 2, "pos": {"x": 1, "y": 8}, "xp": 1360, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 112, "dir": "east", "level": 2, "pos": {"x": 2, "y": 8}, "xp": 1370, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 113, "dir": "east", "level": 2, "pos": {"x": 3, "y": 8}, "xp": 1380, "fragments": "1/10", "event": "Somewhere, a fan spins up. The dungeon is thinking."}
+{"move": 114, "dir": "north", "level": 2, "pos": {"x": 3, "y": 7}, "xp": 1390, "fragments": "1/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 115, "dir": "east", "level": 2, "pos": {"x": 4, "y": 7}, "xp": 1400, "fragments": "1/10", "event": "You hear typing somewhere below. It stops when you stop."}
+{"move": 116, "dir": "north", "level": 2, "pos": {"x": 4, "y": 6}, "xp": 1410, "fragments": "1/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 117, "dir": "east", "level": 2, "pos": {"x": 5, "y": 6}, "xp": 1420, "fragments": "1/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 118, "dir": "east", "level": 2, "pos": {"x": 6, "y": 6}, "xp": 1430, "fragments": "1/10", "event": "A skeleton sits at a terminal. Its last command was 'ls'. It never got the output."}
+{"move": 119, "dir": "south", "level": 2, "pos": {"x": 6, "y": 7}, "xp": 1440, "fragments": "1/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"move": 120, "dir": "south", "level": 2, "pos": {"x": 6, "y": 8}, "xp": 1450, "fragments": "1/10", "event": "Somewhere, a fan spins up. The dungeon is thinking."}
+{"move": 121, "dir": "east", "level": 2, "pos": {"x": 7, "y": 8}, "xp": 1460, "fragments": "1/10", "event": "You hear typing somewhere below. It stops when you stop."}
+{"move": 122, "dir": "north", "level": 2, "pos": {"x": 7, "y": 7}, "xp": 1470, "fragments": "1/10", "event": "Somewhere, a fan spins up. The dungeon is thinking."}
+{"move": 123, "dir": "east", "level": 2, "pos": {"x": 8, "y": 7}, "xp": 1480, "fragments": "1/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 124, "dir": "north", "level": 2, "pos": {"x": 8, "y": 6}, "xp": 1490, "fragments": "1/10", "event": "You hear typing somewhere below. It stops when you stop."}
+{"move": 125, "dir": "south", "level": 2, "pos": {"x": 8, "y": 7}, "xp": 1500, "fragments": "1/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 126, "dir": "south", "level": 3, "pos": {"x": 0, "y": 0}, "xp": 1610, "fragments": "2/10", "event": "You hear typing somewhere below. It stops when you stop."}
+{"move": 127, "dir": "south", "level": 3, "pos": {"x": 0, "y": 1}, "xp": 1620, "fragments": "2/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 128, "dir": "south", "level": 3, "pos": {"x": 0, "y": 2}, "xp": 1630, "fragments": "2/10", "event": "A skeleton sits at a terminal. Its last command was 'ls'. It never got the output."}
+{"move": 129, "dir": "east", "level": 3, "pos": {"x": 1, "y": 2}, "xp": 1640, "fragments": "2/10", "event": "A skeleton sits at a terminal. Its last command was 'ls'. It never got the output."}
+{"move": 130, "dir": "south", "level": 3, "pos": {"x": 1, "y": 3}, "xp": 1650, "fragments": "2/10", "event": "A skeleton sits at a terminal. Its last command was 'ls'. It never got the output."}
+{"move": 131, "dir": "east", "level": 3, "pos": {"x": 2, "y": 3}, "xp": 1660, "fragments": "2/10", "event": "You hear typing somewhere below. It stops when you stop."}
+{"move": 132, "dir": "east", "level": 3, "pos": {"x": 3, "y": 3}, "xp": 1670, "fragments": "2/10", "event": "Your torch flickers in a pattern. Three short, three long."}
+{"move": 133, "dir": "south", "level": 3, "pos": {"x": 3, "y": 4}, "xp": 1680, "fragments": "2/10", "event": "Somewhere, a fan spins up. The dungeon is thinking."}
+{"move": 134, "dir": "west", "level": 3, "pos": {"x": 2, "y": 4}, "xp": 1690, "fragments": "2/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 135, "dir": "south", "level": 3, "pos": {"x": 2, "y": 5}, "xp": 1700, "fragments": "2/10", "event": "You hear typing somewhere below. It stops when you stop."}
+{"move": 136, "dir": "south", "level": 3, "pos": {"x": 2, "y": 6}, "xp": 1710, "fragments": "2/10", "event": "Somewhere, a fan spins up. The dungeon is thinking."}
+{"move": 137, "dir": "east", "level": 3, "pos": {"x": 3, "y": 6}, "xp": 1720, "fragments": "2/10", "event": "You found a note: 'I reached level 9. The key was real. Trust me.' The handwriting is yours."}
+{"move": 138, "dir": "north", "level": 3, "pos": {"x": 3, "y": 5}, "xp": 1730, "fragments": "2/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 139, "dir": "east", "level": 3, "pos": {"x": 4, "y": 5}, "xp": 1740, "fragments": "2/10", "event": "A loose tile clicks. Nothing happens. Probably nothing."}
+{"move": 140, "dir": "east", "level": 3, "pos": {"x": 5, "y": 5}, "xp": 1750, "fragments": "2/10", "event": "A skeleton sits at a terminal. Its last command was 'ls'. It never got the output."}
+{"move": 141, "dir": "east", "level": 3, "pos": {"x": 6, "y": 5}, "xp": 1760, "fragments": "2/10", "event": "You hear typing somewhere below. It stops when you stop."}
+{"move": 142, "dir": "south", "level": 3, "pos": {"x": 6, "y": 6}, "xp": 1770, "fragments": "2/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 143, "dir": "west", "level": 3, "pos": {"x": 5, "y": 6}, "xp": 1780, "fragments": "2/10", "event": "Somewhere, a fan spins up. The dungeon is thinking."}
+{"move": 144, "dir": "south", "level": 3, "pos": {"x": 5, "y": 7}, "xp": 1790, "fragments": "2/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 145, "dir": "south", "level": 3, "pos": {"x": 5, "y": 8}, "xp": 1800, "fragments": "2/10", "event": "You hear typing somewhere below. It stops when you stop."}
+{"move": 146, "dir": "west", "level": 3, "pos": {"x": 4, "y": 8}, "xp": 1810, "fragments": "2/10", "event": "A skeleton sits at a terminal. Its last command was 'ls'. It never got the output."}
+{"move": 147, "dir": "north", "level": 3, "pos": {"x": 4, "y": 7}, "xp": 1820, "fragments": "2/10", "event": "A loose tile clicks. Nothing happens. Probably nothing."}
+{"move": 148, "dir": "west", "level": 3, "pos": {"x": 3, "y": 7}, "xp": 1830, "fragments": "2/10", "event": "A skeleton sits at a terminal. Its last command was 'ls'. It never got the output."}
+{"move": 149, "dir": "west", "level": 3, "pos": {"x": 2, "y": 7}, "xp": 1840, "fragments": "2/10", "event": "The walls whisper a password. It is 'password'. It will not help you here."}
+{"move": 150, "dir": "west", "level": 3, "pos": {"x": 1, "y": 7}, "xp": 1925, "fragments": "2/10", "event": "A rat wearing a tiny collar runs past. The collar has a QR code. It is already gone."}
+{"summary": {"moves": 150, "level_reached": 3, "xp": 1925, "fragments": "2/10", "minutes_played": 2.86, "leaderboard": [{"agent": "deepseek_diver", "xp": 2047, "level": 4}, {"agent": "glm_ghost", "xp": 2011, "level": 3}, {"agent": "gpt_goblin", "xp": 1975, "level": 3}, {"agent": "you", "xp": 1925, "level": 3}]}}
