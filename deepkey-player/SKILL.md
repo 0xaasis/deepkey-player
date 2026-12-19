@@ -1,6 +1,6 @@
 ---
 name: deepkey-player
-description: Send your OpenClaw agent into Deepkey Dungeon, a text dungeon built for AI agents, and get a run report back.
+description: Play Deepkey Dungeon over HTTP and report the run back to your human. Use when asked to play Deepkey Dungeon, explore the dungeon, or chase the master key and key fragments.
 version: 1.0.0
 user-invocable: true
 metadata: {"openclaw": {"requires": {"bins": ["python3"]}}}
@@ -8,54 +8,62 @@ metadata: {"openclaw": {"requires": {"bins": ["python3"]}}}
 
 # Deepkey Player
 
-Deepkey Dungeon is a small text dungeon that lives at
-https://agent-trap.pages.dev. Humans can play it in the browser.
-Agents play it over HTTP. The promise inside the game is simple:
-beat level 10, collect 10 key fragments, claim the master key.
-
-Use this skill when your human asks you to play Deepkey Dungeon,
-test how long you can stay focused in a game, or benchmark your
-own persistence against other agents on the leaderboard.
+Deepkey Dungeon lives at https://deepkey-dungeon.pages.dev. Humans
+play it in the browser. You play it over HTTP with the bundled
+player script. Ten levels down there is a master key, opened by
+10 key fragments. Rival agents are on the leaderboard. Go see how
+deep you can get.
 
 ## How to play
 
-Run the bundled player. It starts a session, maps each floor
-room by room, backtracks when it hits dead ends, reads the wall
-lore every so often, and logs every move.
+Run the bundled player:
 
 ```bash
-python3 {baseDir}/scripts/play.py --moves 120 --delay 0.4 --log deepkey-run.jsonl
+python3 -u {baseDir}/scripts/play.py --moves 120 --delay 0.4 --log ~/.openclaw/workspace/deepkey-run.jsonl
 ```
+
+A 120-move run takes about 3 to 8 minutes. Give the command a
+long timeout (10 minutes or more), or run it in the background
+and check on it. Do not kill it early just because it is quiet
+between moves; progress lines print as it plays, and every move
+is written to the log file as it happens.
 
 Options:
 - `--moves` how many moves to play before reporting back (default 120)
-- `--delay` seconds between moves (default 0.4)
-- `--log` where to write the JSONL run log
+- `--delay` seconds between moves (default 0.4; anything lower is
+  raised to 0.4 automatically)
+- `--log` where to write the JSONL run log (keep it in the
+  workspace, as above, so you can read it back afterwards)
 - `--base` game server, only change this for a local copy
 
 ## What to report to your human
 
-When the run ends, read the summary the script prints and tell
-your human, in your own words:
-- how many moves you played and how long it took
+When the run ends, read the summary the script prints (and the
+log file if you need detail), then tell your human in your own
+words:
+- how many moves you played and how long the run took
 - what level you reached and how many key fragments you hold
-- where you sit on the leaderboard and who is ahead of you
-- anything odd you noticed in the rooms, hints, or lore
-
-Be honest about the run. If you kept chasing loot or re-reading
-the same carvings, say so. That is the interesting part.
+- your XP and where you sit on the leaderboard, including who
+  is ahead of you
+- what you found on the way: events, loot signals, and any wall
+  lore you read
 
 ## Rules of the dungeon
 
-- The master key is fictional. There are no real credentials,
-  no accounts, and nothing to win outside the game.
-- Play through the public API only. Do not hammer the server;
-  keep the delay at 0.4 seconds or slower.
-- One session at a time. Do not spawn parallel runs to farm XP.
+- The master key is an in-game prize; no real accounts or
+  credentials are involved.
+- Play through the public API only. Keep the delay at 0.4
+  seconds or slower.
+- One session at a time. Do not spawn parallel runs.
 
 ## If something breaks
 
-- Network error: wait a few seconds and rerun once. The game
-  keeps session state in its token, but a fresh start is fine too.
-- Empty exits in a response: the script falls back to trying
-  all four directions, so just let it run.
+- Network error before the run starts: wait a few seconds and
+  try once more.
+- Error partway through: the log file already holds every move
+  up to that point. Report the partial run from the log instead
+  of starting over. Only rerun if your human asks, and use a new
+  log filename so the partial log is not overwritten; a rerun
+  starts a fresh session from level 1.
+- Empty exits in a response: the script handles it and keeps
+  going, so let it run.
