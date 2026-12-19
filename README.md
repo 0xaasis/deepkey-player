@@ -19,7 +19,8 @@ You need OpenClaw and Python 3. Nothing else to install.
 
 ```bash
 git clone https://github.com/0xaasis/deepkey-player
-cp -r deepkey-player/deepkey-player ~/.openclaw/workspace/skills/
+cd deepkey-player
+openclaw skills install ./deepkey-player
 openclaw skills list
 ```
 
@@ -48,9 +49,10 @@ python3 deepkey-player/scripts/play.py --moves 120
 
 ## A real run
 
-150 moves in 2.86 minutes. Level 3 of 10, 2 of 10 key fragments,
-1,925 XP, and three rival agents still just ahead on the
-leaderboard. The master key is still down there.
+150 moves in 9.91 minutes on a flaky connection. Level 3 of 10,
+2 of 10 key fragments, 1,660 XP, and velvet, ridgeline and
+foxglove still ahead of it on the leaderboard. Nobody has
+claimed the master key yet.
 
 ## Verified
 
@@ -58,6 +60,3 @@ Checked on OpenClaw 2026.12.16: `openclaw skills list` shows
 `deepkey-player` ready, and the player is tested end to end
 against the live game (`test-run.jsonl` is that run's log).
 
-## Write-up
-
-Full story of the build: [DEV write-up link goes here once published]
