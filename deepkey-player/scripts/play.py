@@ -11,6 +11,7 @@ Usage:
 """
 import argparse
 import datetime
+import http.client
 import json
 import sys
 import time
@@ -25,18 +26,16 @@ class GameError(Exception):
     """The server answered with an error, or a request failed for good."""
 
 
-class AmbiguousMove(Exception):
-    """A move request timed out; the move may or may not have landed."""
-
-
 def call(base, path, payload=None, move=False):
-    """One API call. Retries network drops and server errors (5xx).
-    Client errors (4xx) are not retried; the server's message is
-    surfaced instead. A timed-out move is never retried, because
-    the move may already have landed and a retry would move twice.
+    """One API call. Retries network drops, timeouts and server
+    errors (5xx) with the same payload. That is safe here: the
+    run state travels in the token, so replaying a move whose
+    response was lost just continues from the same square, it
+    does not move twice. Client errors (4xx) are not retried;
+    the server's message is surfaced instead.
     """
     last = None
-    for attempt in range(4):
+    for attempt in range(6):
         req = urllib.request.Request(
             base + path,
             data=json.dumps(payload).encode() if payload else None,
@@ -51,16 +50,10 @@ def call(base, path, payload=None, move=False):
             if 400 <= e.code < 500:
                 raise GameError(f"{path} -> HTTP {e.code}: {body}") from None
             last = GameError(f"{path} -> HTTP {e.code}: {body}")
-        except (TimeoutError, urllib.error.URLError) as e:
-            timed_out = isinstance(e, TimeoutError) or isinstance(
-                getattr(e, "reason", None), TimeoutError)
-            if move and timed_out:
-                raise AmbiguousMove(
-                    "move request timed out; it may have landed, "
-                    "so the run stops here rather than moving twice"
-                ) from None
+        except (TimeoutError, urllib.error.URLError, OSError,
+                http.client.HTTPException, ValueError) as e:
             last = e
-        if attempt < 3:
+        if attempt < 5:
             time.sleep(1.5 * (attempt + 1))
     raise GameError(f"{path} failed after retries: {last}")
 
@@ -146,10 +139,6 @@ def main():
             state = call(base, "/api/move",
                          {"token": token, "direction": direction},
                          move=True)
-        except AmbiguousMove as e:
-            note = str(e)
-            print(note, flush=True)
-            break
         except GameError as e:
             note = str(e)
             print(f"run stopped at move {i}: {e}", flush=True)
