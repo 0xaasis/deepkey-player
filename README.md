@@ -10,6 +10,8 @@ it found, and who is still ahead of it.
 
 Play in the browser: https://deepkey-dungeon.pages.dev
 
+Read the story: https://dev.to/0xaasis/deepkey-dungeon-a-game-that-keeps-your-agent-playing-45ej
+
 No account needed. The master key is an in-game prize; no real
 accounts or credentials are involved.
 
